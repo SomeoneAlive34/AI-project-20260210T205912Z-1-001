@@ -1,0 +1,4 @@
+eclipse.preferences.version=1
+encoding//src/main/java/hot_encoding/BasicCSVStats.java=UTF-8
+encoding//src/main/java/hot_encoding/NormalizeCSV.java=UTF-8
+encoding//src/main/java/hot_encoding/OneHotEncoderCSV.java=UTF-8
